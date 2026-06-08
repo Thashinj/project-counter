@@ -1,0 +1,29 @@
+@font-face {
+    src: url("PlaywriteGBJ-VariableFont_wght.ttf");
+    font-family: "PlayWriteGBJ"
+}
+* {
+    margin: 0;
+}
+
+#countable {
+    display: block;
+    text-align: center;
+    font-family: "PlayWriteGBJ";
+    font-size: 50px;
+}
+#buttonContainer {
+    text-align: center;
+}
+.buttons {
+    padding: 10px 20px;
+    font-size: 20px;
+    color: rgb(115, 0, 81);
+    background-color: rgb(255, 134, 134);
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.25s;
+}
+.buttons:hover {
+    background-color: rgb(193, 104, 104);
+}
